@@ -1,3 +1,5 @@
+* [Adobe Type Tools](https://github.com/adobe-type-tools)
+* [Adobe Fonts](https://github.com/adobe-fonts)
 * [booleanOperations](https://github.com/typemytype/booleanOperations)
 * [defcon](https://github.com/typesupply/defcon)
 * [fontMath](https://github.com/typesupply/fontMath)
