@@ -1,4 +1,4 @@
 Hello and welcome to the AFDKO wiki!
 
-* [References](https://github.com/adobe-type-tools/afdko/wiki/References)
+* [References](References)
 * [Related GitHub Projects](Related-GitHub-Projects)
