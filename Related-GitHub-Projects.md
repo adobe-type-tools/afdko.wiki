@@ -7,6 +7,5 @@
 * [fontPens](https://github.com/robofab-developers/fontPens)
 * [fontTools](https://github.com/fonttools/fonttools)
 * [mutatorMath](https://github.com/LettError/MutatorMath)
-* [subprocess32](https://github.com/google/python-subprocess32)
 * [ufoLib](https://github.com/unified-font-object/ufoLib)
 * [ufoNormalizer](https://github.com/unified-font-object/ufoNormalizer)
