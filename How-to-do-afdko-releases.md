@@ -36,12 +36,14 @@ Every new tag must be an increment of the most recent tag.
   * `2.7.1rc2`
 
 ### Final releases
+* Wait until the last release candidate version is about one week old
 * Issuing the **final release** version requires several steps:
   1. Update the date of the most recent version in **NEWS.md**
   2. Commit the NEWS.md change to the `release` branch
-  3. Merge the `release` branch into the `master` branch
-  4. Delete the `release` branch
-  5. Tag the merge commit according to the **final release tag requirements** defined below
+  3. Cherry-pick the commit to the `develop` branch
+  4. Merge the `release` branch into the `master` branch
+  5. Delete the `release` branch
+  6. Tag the merge commit according to the **final release tag requirements** defined below
 * Remove pre-release and release candidate tags from local and remote repositories
 * Delete [draft releases](https://github.com/adobe-type-tools/afdko/releases) from GitHub
 * Delete [pre-release and release candidate releases](https://pypi.org/manage/project/afdko/releases/) from PyPI
