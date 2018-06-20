@@ -20,6 +20,7 @@ Every new tag must be an increment of the most recent tag.
 * Issuing the **first release candidate** version requires several steps:
   1. Close the [Project for the current sprint](https://github.com/adobe-type-tools/afdko/projects/)
   2. Commit the changes to **NEWS.md** in the `develop` branch ([example commit](https://github.com/adobe-type-tools/afdko/commit/0fafbb1df431c82d04e9eaf394d29d1e729336de))
+     * DO NOT use `[skip ci]` in the commit message
   3. Make a new branch named `release` (from `develop`)
   4. Push the `release` branch to the remote origin (i.e. to GitHub)
   5. Tag the last commit of the `release` branch according to the **release candidate tag requirements** defined below
