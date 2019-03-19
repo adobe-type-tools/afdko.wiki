@@ -1,0 +1,1 @@
+* The Mac wheel must be built with a [fork of `cibuildwheel`](https://github.com/adobe-type-tools/cibuildwheel) which has **wheel** pinned to version 0.31.1 and **delocate** pinned to version 0.7.3. With newer versions the C-tools will NOT be set as executable in the wheel file.
