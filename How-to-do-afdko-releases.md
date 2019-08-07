@@ -24,13 +24,13 @@ Every new tag must be an increment of the last tag.
      * Use `[skip ci]` in the commit message.
   2. Push the commit to the origin.
   3. Locally, make a branch of `develop` called `release`.
-  4. Checkout the `master` branch.
+  4. Checkout the `origin/master` branch.
   5. Locally, merge the `release` branch into `master`.
   6. Push the merge commit to the origin.
   7. Tag the merge commit in `master` according to the **final release tag requirements** defined below;
      * The tag **must not** have any pre-release segment.
      * Assuming `2.7.1rc2` was the last tag, the **final release** tag must be `2.7.1`.
   8. Delete the local `release` and `master` branches.
-  9. Remove pre-release and release candidate tags from local and remote repositories.
+  9. Remove pre-release and release candidate tags from local and remote repositories (*after* builds have all completed).
   10. Delete [draft releases](https://github.com/adobe-type-tools/afdko/releases) from GitHub.
   11. Delete [pre-release and release candidate releases](https://pypi.org/manage/project/afdko/releases/) from PyPI.
