@@ -32,5 +32,6 @@ Every new tag must be an increment of the last tag.
      * Assuming `2.7.1rc2` was the last tag, the **final release** tag must be `2.7.1`.
   8. Delete the local `release` and `master` branches.
   9. Remove pre-release and release candidate tags from local and remote repositories (*after* builds have all completed).
-  10. Delete [draft releases](https://github.com/adobe-type-tools/afdko/releases) from GitHub.
-  11. Delete [pre-release and release candidate releases](https://pypi.org/manage/project/afdko/releases/) from PyPI.
+  10. Un-tick the "This is a pre-release" checkbox in the release in GitHub ("Edit Release")
+  11. Delete [draft releases](https://github.com/adobe-type-tools/afdko/releases) from GitHub.
+  12. Delete [pre-release and release candidate releases](https://pypi.org/manage/project/afdko/releases/) from PyPI.
