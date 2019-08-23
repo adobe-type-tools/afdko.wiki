@@ -2,9 +2,9 @@
     <thead>
         <tr>
             <th colspan=2 rowspan=2></th>
-            <th>AppVeyor</th>
-            <th colspan=2>Travis CI</th>
-            <th colspan=2>CircleCI</th>
+            <th><a href="https://ci.appveyor.com/project/adobe-type-tools/afdko">AppVeyor</a></th>
+            <th colspan=2><a href="https://travis-ci.org/adobe-type-tools/afdko">Travis CI</a></th>
+            <th colspan=2><a href="https://circleci.com/gh/adobe-type-tools/afdko">CircleCI</a></th>
         </tr>
         <tr>
             <td>Windows</td>
