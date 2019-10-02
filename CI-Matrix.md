@@ -60,9 +60,9 @@
             <td></td>
             <td>✅</td>
             <td>✅</td>
-            <td>🔄</td>
-            <td>🔄</td>
-            <td>🔄</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
         </tr>
         <tr>
             <td rowspan=3><code>wheel</code><br> deployment</td>
