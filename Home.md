@@ -6,3 +6,4 @@ Hello and welcome to the AFDKO wiki!
 * [Notes about Python wheels](Notes-about-Python-wheels)
 * [CI Matrix](CI-Matrix)
 * [Code Style](Code-Style)
+* [How To](How-To)
