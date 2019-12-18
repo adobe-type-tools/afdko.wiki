@@ -5,3 +5,4 @@ Hello and welcome to the AFDKO wiki!
 * [How to do afdko releases](How-to-do-afdko-releases)
 * [Notes about Python wheels](Notes-about-Python-wheels)
 * [CI Matrix](CI-Matrix)
+* [Code Style](Code-Style)
