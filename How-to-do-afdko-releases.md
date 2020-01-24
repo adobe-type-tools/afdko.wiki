@@ -30,6 +30,7 @@ Every new tag must be an increment of the last tag.
   7. Tag the merge commit in `master` according to the **final release tag requirements** defined below;
      * The tag **must not** have any pre-release segment.
      * Assuming `2.7.1rc2` was the last tag, the **final release** tag must be `2.7.1`.
+     * **Make sure you actually push the tag to origin**
   8. Delete the local `release` and `master` branches.
   9. Remove pre-release and release candidate tags from local and remote repositories (*after* builds have all completed).
   10. Un-tick the "This is a pre-release" checkbox in the release in GitHub ("Edit Release")
