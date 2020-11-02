@@ -6,11 +6,15 @@
             <th colspan=2><a href="https://travis-ci.org/adobe-type-tools/afdko">Travis CI</a></th>
             <th colspan=2><a href="https://circleci.com/gh/adobe-type-tools/afdko">CircleCI</a></th>
             <th colspan=3><a href="https://dev.azure.com/adobe-type-tools/afdko/_build">Azure Pipelines</a></th>
+            <th colspan=3><a href="https://github.com/adobe-type-tools/afdko/actions">GitHub Actions</a></th>
         </tr>
         <tr>
             <td>Windows</td>
             <td>macOS</td>
             <td>Linux</td>
+            <td>macOS</td>
+            <td>Linux</td>
+            <td>Windows</td>
             <td>macOS</td>
             <td>Linux</td>
             <td>Windows</td>
@@ -29,6 +33,9 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
+            <td></td>
+            <td>✅</td>
         </tr>
         <tr>
             <td colspan=2>Static code analysis</td>
@@ -40,18 +47,24 @@
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
+            <td></td>
+            <td>✅</td>
         </tr>
         <tr>
-            <td rowspan=2>Integration<br>tests</td>
+            <td rowspan=3>Integration<br>tests</td>
             <td>py36</td>
             <td>✅</td>
+            <td>❌</td>
+            <td>❌</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
             <td>✅</td>
             <td>✅</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>✅</td>
         </tr>
         <tr>
             <td>py37</td>
@@ -60,6 +73,23 @@
             <td></td>
             <td>✅</td>
             <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+        </tr>
+        <tr>
+            <td>py38</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
             <td>✅</td>
             <td>✅</td>
             <td>✅</td>
@@ -75,42 +105,55 @@
             <td></td>
             <td></td>
             <td></td>
+            <td>🔄</td>
+            <td></td>
+            <td></td>
         </tr>
         <tr>
             <td>mac</td>
             <td></td>
-            <td>✅</td>
+            <td>❌</td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
+            <td></td>
+            <td>🔄</td>
             <td></td>
         </tr>
         <tr>
             <td>linux</td>
             <td></td>
             <td></td>
-            <td>✅</td>
+            <td>❌</td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
+            <td></td>
+            <td>🔄</td>
         </tr>
         <tr>
             <td colspan=2><code>sdist</code> deployment</td>
             <td></td>
-            <td>✅</td>
+            <td>❌</td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
             <td></td>
+            <td></td>
+            <td></td>
+            <td>🔄</td>
         </tr>
     </tbody>
 </table>
 
-> ✅enabled<br>
-🔄work in progress
+> ✅ enabled<br>
+🔄 work in progress<br>
+❌ phasing out
