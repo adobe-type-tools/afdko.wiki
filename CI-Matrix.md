@@ -27,14 +27,6 @@
             <td />
             <td />
             <td>✅</td>
-            <td />
-            <td />
-        </tr>
-        <tr>
-            <td colspan=2>Security analysis</td>
-            <td />
-            <td />
-            <td />
             <td>✅</td>
             <td>✅</td>
         </tr>
