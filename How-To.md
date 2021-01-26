@@ -25,7 +25,7 @@ sfntedit -a CFF=mytable.CFF mynewfont.otf
 ```
 cp myfont.otf mynewfont.otf
 tx -cff2 -S +b myfont.otf > mytable.CFF2
-sfntedit -a CFF=mytable.CFF2 mynewfont.otf
+sfntedit -a CFF2=mytable.CFF2 mynewfont.otf
 ```
 
 
