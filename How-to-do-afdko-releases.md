@@ -37,3 +37,4 @@ Every new tag must be an increment of the last tag.
   11. Delete [draft releases](https://github.com/adobe-type-tools/afdko/releases) from GitHub.
   12. Delete [pre-release and release candidate releases](https://pypi.org/manage/project/afdko/releases/) from PyPI.
   13. Edit release description with a link to the release's notes in NEWS.md (see [previous releases](https://github.com/adobe-type-tools/afdko/releases) for reference)
+  14. In GitHub, merge `master` back into `develop` to keep them in sync and ensure the release tag is present on `develop`.
