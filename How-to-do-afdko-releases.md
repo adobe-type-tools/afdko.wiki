@@ -21,7 +21,7 @@ Every new tag must be an increment of the last tag.
  00. Issue one last pre-release, to make sure all systems are go. This extra step will greatly reduce the changes of a botched final release.
   0. If you have a local branch named `master`, delete it.
   1. Commit the changes to **NEWS.md** in the `develop` branch ([example commit](https://github.com/adobe-type-tools/afdko/commit/287b954f96a4f484c867b7ae66aeaf75b5fe6dd8)).
-     * Use `[skip ci]` in the commit message.
+     * Do NOT use `[skip ci]` in the commit message.
   2. Push the commit to the origin.
   3. Locally, make a branch of `develop` called `release`.
   4. Checkout the `origin/master` branch.
