@@ -30,6 +30,10 @@ Running Font Bakery requires specifying a profile. Adobe Fonts' profile is named
 
        fontbakery check-adobefonts --verbose MyFont-Regular.ttf
 
+- on one font and **generate a report** in HTML format:
+
+       fontbakery check-adobefonts --html report.html MyFont-Regular.ttf
+
 - on multiple fonts:
 
        fontbakery check-adobefonts MyFont-Regular.ttf MyFont-Bold.ttf MyFont-Italic.ttf MyFont-BoldItalic.ttf
