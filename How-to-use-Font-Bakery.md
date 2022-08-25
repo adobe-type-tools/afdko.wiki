@@ -62,6 +62,10 @@ Running Font Bakery requires specifying a profile. Adobe Fonts' profile is named
 
        fontbakery check-adobefonts -c font_version -c sfnt_version MyFont-Regular.otf
 
+### List all available options
+
+    fontbakery check-adobefonts --help
+
 ## How to interpret the checks' results?
 
 - **INFO**
