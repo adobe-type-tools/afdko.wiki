@@ -34,7 +34,7 @@ Running Font Bakery requires specifying a profile. Adobe Fonts profile is named 
 
        fontbakery check-adobefonts --html report.html MyFont-Regular.ttf
 
-- on one font, but only show the checks that FAIL:
+- on one font, but **only show the checks that FAIL**:
 
        fontbakery check-adobefonts --loglevel FAIL MyFont-Regular.ttf
 
