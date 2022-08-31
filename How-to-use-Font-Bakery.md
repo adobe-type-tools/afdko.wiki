@@ -1,6 +1,6 @@
 [Font Bakery](https://github.com/googlefonts/fontbakery) is a command-line tool for checking the technical quality of font files.
 
-Adobe Fonts' font-processing pipeline uses Font Bakery to validate all the fonts submitted by foundry partners.
+Adobe Fonts font-processing pipeline uses Font Bakery to validate all the fonts submitted by foundry partners.
 
 Font Bakery includes a profile named `check-adobefonts` which will execute only the checks that are deemed important to the Adobe Fonts team.
 
@@ -18,7 +18,7 @@ Command to install a **beta version** of Font Bakery:
 
 ## How to run Font Bakery?
 
-Running Font Bakery requires specifying a profile. Adobe Fonts' profile is named `check-adobefonts`.
+Running Font Bakery requires specifying a profile. Adobe Fonts profile is named `check-adobefonts`.
 
 ### Run all checks
 
@@ -46,7 +46,7 @@ Running Font Bakery requires specifying a profile. Adobe Fonts' profile is named
 
        fontbakery check-adobefonts MyFont-*.ttf
 
-### List all checks (that are included in the Adobe Fonts' profile)
+### List all checks (that are included in the Adobe Fonts profile)
 
     fontbakery check-adobefonts --list-checks MyFont-Regular.ttf
 
@@ -70,7 +70,7 @@ Running Font Bakery requires specifying a profile. Adobe Fonts' profile is named
 
     fontbakery check-adobefonts --help
 
-## How to interpret the checks' results?
+## How to interpret the results?
 
 - **INFO**
 
@@ -90,7 +90,7 @@ Running Font Bakery requires specifying a profile. Adobe Fonts' profile is named
 
 - **FAIL**
 
-  A font issue that must be fixed. Adobe Fonts' font-processing pipeline will reject the font.
+  A font issue that must be fixed. Adobe Fonts font-processing pipeline will reject the font.
 
 - **ERROR**
 
