@@ -94,5 +94,4 @@ Running Font Bakery requires specifying a profile. Adobe Fonts profile is named 
 
 - **ERROR**
 
-  The check failed because of a bug in Font Bakery's own code.
-Please report it at https://github.com/googlefonts/fontbakery/issues
+  The check failed because of a bug in Font Bakery's own code.<br>Please report it at https://github.com/googlefonts/fontbakery/issues
