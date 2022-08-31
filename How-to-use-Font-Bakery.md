@@ -6,7 +6,15 @@ Font Bakery includes a profile named `check-adobefonts` which will execute only 
 
 ## How to install Font Bakery
 
-Python version 3.7 (or greater) is required for running Font Bakery. Please refer to the instructions provided at [www.python.org](https://www.python.org/) for downloading and installing Python on your platform.
+#### Requirements
+
+- **Python** version 3.7 (or greater)
+<br>To determine if your system has Python installed and which version, run this command: `python --version`
+<br>Please refer to the instructions provided at [python.org](https://www.python.org/) for downloading and installing Python on your platform.
+
+- **`pip`** version 22.0 (or greater)
+<br>To determine if your Python environment has `pip` installed and which version, run this command: `python -m pip --version`
+<br>Please refer to the instructions provided at [pip.pypa.io](https://pip.pypa.io/en/stable/installation/) for downloading and installing `pip` on your Python environment.
 
 Command to install a **stable version** of Font Bakery:
 
