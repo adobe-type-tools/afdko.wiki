@@ -4,7 +4,7 @@ Adobe Fonts font-processing pipeline uses Font Bakery to validate all the fonts 
 
 Font Bakery includes a profile named `check-adobefonts` which will execute only the checks that are deemed important to the Adobe Fonts team.
 
-## How to install Font Bakery?
+## How to install Font Bakery
 
 Python version 3.7 (or greater) is required for running Font Bakery. Please refer to the instructions provided at [www.python.org](https://www.python.org/) for downloading and installing Python on your platform.
 
@@ -16,7 +16,7 @@ Command to install a **beta version** of Font Bakery:
 
     python -m pip install --upgrade --pre fontbakery'[freetype]'
 
-## How to run Font Bakery?
+## How to run Font Bakery
 
 Running Font Bakery requires specifying a profile. Adobe Fonts profile is named `check-adobefonts`.
 
@@ -70,7 +70,7 @@ Running Font Bakery requires specifying a profile. Adobe Fonts profile is named 
 
     fontbakery check-adobefonts --help
 
-## How to interpret the results?
+## How to interpret the results
 
 - **INFO**
 
