@@ -16,6 +16,8 @@ Font Bakery includes a profile named `check-adobefonts` which will execute only 
 <br>To determine if your Python environment has `pip` installed and which version, run this command: `python -m pip --version`
 <br>Please refer to the instructions provided at [pip.pypa.io](https://pip.pypa.io/en/stable/installation/) for downloading and installing `pip` on your Python environment.
 
+⚠️ **IMPORTANT**: If you have Python 2.x installed in your system, you may have to use `python3` (instead of `python`) in the commands below.
+
 Command to install a **stable version** of Font Bakery:
 
     python -m pip install --upgrade fontbakery'[freetype]'
