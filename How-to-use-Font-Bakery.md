@@ -8,7 +8,7 @@ Font Bakery includes a profile named `check-adobefonts` which will execute only 
 
 #### Requirements
 
-- **Python** version 3.7 (or greater)
+- **Python** version 3.8 (or greater)
 <br>To determine if your system has Python installed and which version, run this command: `python --version`
 <br>Please refer to the instructions provided at [python.org](https://www.python.org/) for downloading and installing Python on your platform.
 
